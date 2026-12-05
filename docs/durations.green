@@ -11,6 +11,7 @@
 0.601 fsharp-nunit
 0.581 gplusplus-igloo
 0.574 gplusplus-googlemock
+0.550 python-hypothesis
 0.548 gcc-googletest
 0.547 clangplusplus-googletest
 0.540 gplusplus-googletest

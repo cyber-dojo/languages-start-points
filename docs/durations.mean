@@ -22,6 +22,7 @@
 0.424 typescript-vitest
 0.417 csharp-reqnroll
 0.404 gcc-cpputest
+0.378 python-hypothesis
 0.367 clojure-midje
 0.365 java-cucumberspring
 0.357 javascript-jest

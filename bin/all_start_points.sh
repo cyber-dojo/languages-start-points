@@ -78,6 +78,7 @@ declare -ar ALL_START_POINTS=(
   python-approval-unittest
   python-assert
   python-behave
+  python-hypothesis
   python-pytest
   python-unittest
   r-runit

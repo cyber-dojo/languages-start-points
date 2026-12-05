@@ -13,6 +13,7 @@
 0.551 gplusplus-googlemock
 0.545 gplusplus-cucumber
 0.544 typescript-vitest
+0.531 python-hypothesis
 0.512 csharp-reqnroll
 0.510 gplusplus-igloo
 0.507 gplusplus-googletest

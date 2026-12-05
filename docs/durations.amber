@@ -82,6 +82,7 @@
 0.057 go-testing
 0.057 clangplusplus-catch
 0.054 gplusplus-catch
+0.054 python-hypothesis
 0.053 perl-testsimple
 0.049 python-pytest
 0.049 gcc-assert
