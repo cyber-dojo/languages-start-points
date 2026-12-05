@@ -23,7 +23,15 @@ function remove_tmps_and_pulled_image()
   if [ -n "${PULLED_IMAGE_ID}" ]; then
     # By ID, so every tag of the image goes with it, and an image pulled by
     # digest alone, which has no tag, goes too.
-    docker image rm --force "${PULLED_IMAGE_ID}" > /dev/null
+    #
+    # The runner's spare containers outlive the runner, and docker will not
+    # remove an image a running container holds, even when forced. Removal is
+    # housekeeping, so a refusal leaves the image in place and prints docker's
+    # reason, and a measurement that finished stays a success.
+    local out
+    if ! out="$(docker image rm --force "${PULLED_IMAGE_ID}" 2>&1)"; then
+      >&2 echo "WARNING: left image ${PULLED_IMAGE_ID} in place: ${out}"
+    fi
   fi
 }
 # Ctrl-C must end this process, not just clean up and carry on to the next
