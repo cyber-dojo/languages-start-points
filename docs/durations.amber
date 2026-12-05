@@ -70,11 +70,13 @@
 0.177 haskell-hunit
 0.174 bash-shunit2
 0.174 coffeescript-jasmine
+0.172 python-hypothesis-unittest
 0.166 java-mockito
 0.164 ruby-minitest
 0.160 clang-assert
 0.149 elm-test
 0.147 rescript-jest
+0.140 python-hypothesis-pytest
 0.133 fortran-funit
 0.131 javascript-assert-jquery
 0.128 bash-bats
@@ -84,7 +86,6 @@
 0.108 gcc-cgreen
 0.101 gplusplus-catch
 0.097 bash-unit
-0.093 python-hypothesis
 0.093 ocaml-alcotest
 0.088 clangplusplus-catch
 0.086 perl-testsimple

@@ -30,8 +30,8 @@
 0.770 gplusplus-catch
 0.757 visual-basic-nunit
 0.737 python-approval-pytest
+0.725 python-hypothesis-pytest
 0.718 csharp-nunit
-0.707 python-hypothesis
 0.686 java-cucumberspring
 0.674 java-powermockito
 0.652 rescript-jest
@@ -77,6 +77,7 @@
 0.248 clang-cgreen
 0.232 javascript-assert
 0.216 r-runit
+0.215 python-hypothesis-unittest
 0.212 ruby-minitest
 0.196 go-gomock
 0.192 php-unit

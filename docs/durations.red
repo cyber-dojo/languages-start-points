@@ -20,11 +20,11 @@
 1.161 swift-xctest
 1.092 csharp-xunit
 1.078 clojure-midje
+1.075 python-hypothesis-pytest
 1.067 gplusplus-catch
 1.025 gplusplus-igloo
 1.011 visual-basic-nunit
 1.003 gcc-cpputest
-0.991 python-hypothesis
 0.962 typescript-jest
 0.935 rescript-jest
 0.925 csharp-nunit
@@ -78,6 +78,7 @@
 0.244 python-unittest
 0.240 ruby-minitest
 0.227 r-runit
+0.220 python-hypothesis-unittest
 0.218 coffeescript-jasmine
 0.214 fortran-funit
 0.206 gcc-assert
