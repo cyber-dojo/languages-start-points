@@ -1,7 +1,7 @@
 {
-  "red_duration": "0.201990083",
-  "amber_duration": "0.243931208",
-  "green_duration": "0.178204333",
-  "mean_duration": "0.20804187466666665",
-  "architecture": "arm64"
+  "red_duration": "0.477121398",
+  "amber_duration": "0.544584116",
+  "green_duration": "0.428874087",
+  "mean_duration": "0.4835265336666667",
+  "architecture": "amd64"
 }
