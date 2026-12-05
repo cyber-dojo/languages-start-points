@@ -23,10 +23,10 @@
 1.092 clojure-midje
 1.062 csharp-xunit
 1.050 clangplusplus-igloo
-1.036 python-hypothesis
 0.982 gcc-cpputest
 0.972 csharp-nunit
 0.965 visual-basic-nunit
+0.961 python-hypothesis-pytest
 0.940 typescript-jest
 0.898 java-cucumberspring
 0.873 rescript-jest
@@ -75,6 +75,7 @@
 0.309 go-convey
 0.286 go-gomock
 0.280 ruby-testunit
+0.251 python-hypothesis-unittest
 0.234 r-runit
 0.231 ruby-minitest
 0.215 javascript-assert
